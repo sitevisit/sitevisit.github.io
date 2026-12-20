@@ -7,7 +7,7 @@
     position: fixed;
     width: 58px;
     height: 58px;
-    right: 25px;
+    left: 25px;
     bottom: 25px;
     background: #25D366;
     color: white;
@@ -33,7 +33,7 @@
     .whatsapp-float {
         width: 52px;
         height: 52px;
-        right: 18px;
+        left: 18px;
         bottom: 18px;
     }
 }
